@@ -1,0 +1,57 @@
+CASE_ID: SC001
+TITLE: Illustrative Money Laundering Case
+YEAR: 2022
+COURT: Supreme Court of India
+ACT: Prevention of Money Laundering Act, 2002
+SECTIONS: Sections 3 and 4
+SUMMARY: Illustrative example involving allegations of money laundering and proceeds of crime.
+OUTCOME: Demonstration placeholder. Replace with a verified judgment outcome.
+JUDGMENT: The case concerns allegations involving concealment of proceeds of crime, financial transactions, and the application of money laundering legislation.
+
+---
+
+CASE_ID: SC002
+TITLE: Illustrative Financial Fraud Case
+YEAR: 2021
+COURT: Supreme Court of India
+ACT: Indian Penal Code, 1860
+SECTIONS: Section 420
+SUMMARY: Illustrative example involving alleged cheating and fraudulent financial transactions.
+OUTCOME: Demonstration placeholder. Replace with a verified judgment outcome.
+JUDGMENT: The matter concerns alleged misrepresentation, cheating, financial loss, and disputed transactions.
+
+---
+
+CASE_ID: SC003
+TITLE: Illustrative PMLA Property Attachment Case
+YEAR: 2023
+COURT: Supreme Court of India
+ACT: Prevention of Money Laundering Act, 2002
+SECTIONS: Sections 5 and 8
+SUMMARY: Illustrative example concerning provisional attachment of property allegedly linked to proceeds of crime.
+OUTCOME: Demonstration placeholder. Replace with a verified judgment outcome.
+JUDGMENT: The dispute concerns attachment of property, alleged proceeds of crime, and proceedings under the Prevention of Money Laundering Act.
+
+---
+
+CASE_ID: SC004
+TITLE: Illustrative Cheque Fraud Case
+YEAR: 2020
+COURT: Supreme Court of India
+ACT: Negotiable Instruments Act, 1881
+SECTIONS: Section 138
+SUMMARY: Illustrative example involving a dishonoured cheque and alleged failure to meet payment obligations.
+OUTCOME: Demonstration placeholder. Replace with a verified judgment outcome.
+JUDGMENT: The matter concerns a dishonoured cheque, a payment dispute, and the legal requirements for proceedings under the Negotiable Instruments Act.
+
+---
+
+CASE_ID: SC005
+TITLE: Illustrative Cyber Financial Fraud Case
+YEAR: 2024
+COURT: Supreme Court of India
+ACT: Information Technology Act, 2000
+SECTIONS: Section 66D
+SUMMARY: Illustrative example involving alleged online impersonation and fraudulent transfer of money.
+OUTCOME: Demonstration placeholder. Replace with a verified judgment outcome.
+JUDGMENT: The matter concerns online financial fraud, impersonation using digital communications, and unauthorized transfers of funds.
